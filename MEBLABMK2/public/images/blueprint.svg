@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none" stroke="currentColor" stroke-width="1.2" font-family="Inter, system-ui, sans-serif">
+  <!-- Kitchen blueprint: top view + elevation -->
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- Background grid -->
+  <rect width="1200" height="800" fill="url(#grid)" opacity="0.35" />
+
+  <!-- TOP VIEW (plan) -->
+  <g opacity="0.85">
+    <text x="80" y="60" fill="currentColor" font-size="13" font-weight="600" letter-spacing="2">PLAN · ТОП 01</text>
+    <!-- Countertop outline -->
+    <rect x="80" y="90" width="480" height="220" rx="4" />
+    <!-- Upper cabinets (shadow) -->
+    <rect x="80" y="90" width="480" height="50" rx="4" opacity="0.5" />
+    <!-- Sink -->
+    <rect x="170" y="140" width="110" height="60" rx="6" opacity="0.7"/>
+    <circle cx="225" cy="170" r="10" opacity="0.7"/>
+    <!-- Induction -->
+    <rect x="320" y="140" width="120" height="60" rx="6" opacity="0.7"/>
+    <rect x="335" y="155" width="45" height="30" rx="2" opacity="0.5"/>
+    <rect x="385" y="155" width="45" height="30" rx="2" opacity="0.5"/>
+    <!-- Fridge -->
+    <rect x="460" y="130" width="80" height="150" rx="4" />
+    <!-- Island -->
+    <rect x="600" y="260" width="220" height="90" rx="6"/>
+    <!-- Dimensions -->
+    <g font-size="10" opacity="0.7">
+      <text x="300" y="330">2400mm</text>
+      <text x="680" y="370">850mm</text>
+      <text x="460" y="300">600</text>
+      <text x="200" y="230">600</text>
+    </g>
+    <g stroke-dasharray="3 3" opacity="0.5">
+      <line x1="150" y1="335" x2="450" y2="335"/>
+      <line x1="150" y1="335" x2="150" y2="330"/>
+      <line x1="450" y1="335" x2="450" y2="330"/>
+      <line x1="600" y1="210" x2="820" y2="210"/>
+      <line x1="600" y1="210" x2="600" y2="215"/>
+      <line x1="820" y1="210" x2="820" y2="215"/>
+    </g>
+  </g>
+
+  <!-- ELEVATION (facade) -->
+  <g opacity="0.85">
+    <text x="80" y="420" fill="currentColor" font-size="13" font-weight="600" letter-spacing="2">ELEVATION · ФАСАД</text>
+    <!-- Floor line -->
+    <line x1="80" y1="680" x2="640" y2="680" stroke-width="2"/>
+    <!-- Wall -->
+    <line x1="80" y1="450" x2="80" y2="680" stroke-width="2"/>
+    <!-- Cabinets base -->
+    <rect x="80" y="560" width="560" height="120" rx="0"/>
+    <!-- Upper cabinets -->
+    <rect x="80" y="450" width="560" height="110" rx="0"/>
+    <!-- Vertical dividers -->
+    <g stroke-width="1">
+      <line x1="180" y1="450" x2="180" y2="560"/>
+      <line x1="280" y1="450" x2="280" y2="560"/>
+      <line x1="380" y1="450" x2="380" y2="560"/>
+      <line x1="480" y1="450" x2="480" y2="560"/>
+      <line x1="180" y1="560" x2="180" y2="680"/>
+      <line x1="280" y1="560" x2="280" y2="680"/>
+      <line x1="380" y1="560" x2="380" y2="680"/>
+      <line x1="480" y1="560" x2="480" y2="680"/>
+    </g>
+    <!-- Handles -->
+    <g opacity="0.8">
+      <circle cx="175" cy="505" r="2" fill="currentColor"/>
+      <circle cx="275" cy="505" r="2" fill="currentColor"/>
+      <circle cx="375" cy="505" r="2" fill="currentColor"/>
+      <circle cx="475" cy="505" r="2" fill="currentColor"/>
+      <line x1="170" y1="620" x2="190" y2="620"/>
+      <line x1="270" y1="620" x2="290" y2="620"/>
+      <line x1="370" y1="620" x2="390" y2="620"/>
+      <line x1="470" y1="620" x2="490" y2="620"/>
+    </g>
+    <!-- Range hood -->
+    <rect x="280" y="450" width="100" height="30" rx="2" opacity="0.6"/>
+    <!-- Sink counter cut-out -->
+    <rect x="370" y="555" width="40" height="6" rx="2" opacity="0.6"/>
+    <!-- Dimensions -->
+    <g font-size="10" opacity="0.7">
+      <text x="340" y="705" fill="currentColor">2400mm</text>
+      <text x="30" y="510" fill="currentColor">720</text>
+      <text x="30" y="620" fill="currentColor">840</text>
+    </g>
+    <g stroke-dasharray="3 3" opacity="0.5">
+      <line x1="80" y1="700" x2="640" y2="700"/>
+      <line x1="80" y1="700" x2="80" y2="695"/>
+      <line x1="640" y1="700" x2="640" y2="695"/>
+    </g>
+  </g>
+
+  <!-- WARDROBE DETAIL -->
+  <g opacity="0.8" transform="translate(750, 400)">
+    <text x="0" y="20" fill="currentColor" font-size="13" font-weight="600" letter-spacing="2">DETAIL · 02</text>
+    <rect x="0" y="40" width="340" height="260" rx="4"/>
+    <line x1="170" y1="40" x2="170" y2="300"/>
+    <line x1="0" y1="100" x2="340" y2="100" opacity="0.5"/>
+    <line x1="0" y1="160" x2="340" y2="160" opacity="0.5"/>
+    <line x1="0" y1="220" x2="340" y2="220" opacity="0.5"/>
+    <!-- Handles -->
+    <circle cx="160" cy="170" r="3" fill="currentColor"/>
+    <!-- Hanging rod -->
+    <line x1="20" y1="75" x2="160" y2="75" stroke-dasharray="4 2"/>
+    <circle cx="20" cy="75" r="3"/>
+    <circle cx="160" cy="75" r="3"/>
+    <g font-size="10" opacity="0.7">
+      <text x="150" y="320" fill="currentColor">1800mm</text>
+      <text x="-30" y="180" fill="currentColor">2400</text>
+    </g>
+  </g>
+
+  <!-- Corner compass/scale -->
+  <g transform="translate(1060, 60)" opacity="0.6">
+    <circle cx="0" cy="0" r="22"/>
+    <path d="M 0 -18 L 5 5 L 0 0 L -5 5 Z" fill="currentColor"/>
+    <text x="-4" y="35" font-size="9" font-weight="600" fill="currentColor">N</text>
+  </g>
+  <g transform="translate(1040, 730)" opacity="0.7">
+    <text x="0" y="0" font-size="10" fill="currentColor">SCALE 1:50 · MEBLAB</text>
+  </g>
+</svg>
